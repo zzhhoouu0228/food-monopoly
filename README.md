@@ -67,6 +67,4 @@
 
 4. **撰寫食記評論**：用餐後點擊右側 **「✍️ 寫評論」** 留下 1～5 星評價與必點餐點，累積專屬團隊的淡江美食資料庫！
 
-* **本機開啟**：本專案採用純原生 HTML / CSS / JavaScript 開發，無需安裝任何套件，直接雙擊 `index.html` 即可於瀏覽器遊玩。
 
-* **GitHub Pages 部署**：將所有檔案推送至 GitHub 儲存庫的 `main` 分支後，前往 `Settings` → `Pages`，將 `Source` 設為 `Deploy from a branch`（`main` / `/root`）即可產生線上遊玩網址。
