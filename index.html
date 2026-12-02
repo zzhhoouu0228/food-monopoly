@@ -39,10 +39,15 @@
                             <div class="cube" id="cube-1">
                                 <div class="face face-1"><span class="pip"></span></div>
                                 <div class="face face-2"><span class="pip"></span><span class="pip"></span></div>
-                                <div class="face face-3"><span class="pip"></span><span class="pip"></span><span class="pip"></span></div>
-                                <div class="face face-4"><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span></div>
-                                <div class="face face-5"><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span></div>
-                                <div class="face face-6"><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span><span class="pip"></span></div>
+                                <div class="face face-3"><span class="pip"></span><span class="pip"></span><span
+                                        class="pip"></span></div>
+                                <div class="face face-4"><span class="pip"></span><span class="pip"></span><span
+                                        class="pip"></span><span class="pip"></span></div>
+                                <div class="face face-5"><span class="pip"></span><span class="pip"></span><span
+                                        class="pip"></span><span class="pip"></span><span class="pip"></span></div>
+                                <div class="face face-6"><span class="pip"></span><span class="pip"></span><span
+                                        class="pip"></span><span class="pip"></span><span class="pip"></span><span
+                                        class="pip"></span></div>
                             </div>
                         </div>
                     </div>
@@ -156,17 +161,19 @@
                 <div class="rule-section">
                     <h4>👥 1. 玩家人數與設定（1～4 人）</h4>
                     <ul>
-                        <li>預設為 2 位玩家，可透過頂部按鈕隨時<strong>新增（最多 4 人）</strong>、<strong>減少（最少 1 人）</strong>或一鍵重置為預設 2 人。</li>
+                        <li>預設為 2 位玩家，可在非移動及定案流程中透過頂部按鈕<strong>新增（最多 4 人）</strong>、<strong>減少（最少 1 人）</strong>或一鍵重置為預設 2
+                            人。</li>
                         <li>點擊棋盤中央的玩家彩色標籤，可自訂專屬暱稱（上限 10 字）。</li>
                     </ul>
                 </div>
 
                 <div class="rule-section">
-                    <h4>🗺️ 2. 棋盤配置（共 28 格順時針環狀路線）</h4>
+                    <h4>🗺️ 2. 棋盤配置（7×7 棋盤，共 24 格順時針環狀路線）</h4>
                     <ul>
-                        <li><strong>20 間餐廳格</strong>：涵蓋淡江大學周邊精選美食店家。</li>
-                        <li><strong>4 個角落自由特區</strong>：右下「🚩 起點 GO」、左下「🤤 大學城廣場」、左上「🍙 i 珍食」、右上「🏮 英專路夜市」。</li>
-                        <li><strong>4 格事件點</strong>：四邊中段平均配置 <strong>2 格「❓ 機會」</strong>與 <strong>2 格「🔮 命運」</strong>（彼此間隔 7 格）。</li>
+                        <li><strong>16 間餐廳格</strong>：涵蓋淡江大學周邊精選美食店家。</li>
+                        <li><strong>4 個角落自由特區</strong>：右下「🚩 起點 GO」、左下「🤤 大學城自己找」、左上「🍙 i 珍食」、右上「🏮 英專路夜市」。</li>
+                        <li><strong>4 格事件點</strong>：四邊各配置一格，共 <strong>2 格「❓ 機會」</strong>與 <strong>2 格「🔮
+                                命運」</strong>（彼此間隔 6 格）。</li>
                     </ul>
                 </div>
 
@@ -176,27 +183,30 @@
                         <li>輪到的玩家點擊「🎲 擲骰決定晚餐」，擲出單顆 3D 六面骰（1～6 點）順時針前進（經過起點不中斷，直接循環計步）。</li>
                         <li><strong>踩中餐廳格</strong>：跳出晚餐定案視窗並顯示該店平均星等與前 3 則高讚攻略，右側評論牆同步切換至該店。</li>
                         <li><strong>踩中角落特區</strong>：觸發「自由選擇權」，可直接在該商圈周邊任選一間店用餐。</li>
-                        <li><strong>🔄 公休 / 重擲一次</strong>：若抽到的店剛好公休或不想吃，棋子會退回本回合擲骰前的位置並由同一位玩家重骰。</li>
+                        <li><strong>🔄 公休 / 重擲一次</strong>：若抽到的店剛好公休或不想吃，棋子會退回本回合擲骰前的位置並由同一位玩家再次點擊擲骰按鈕；目前未限制重擲次數。</li>
                         <li><strong>🎉 就吃這家！（換下一位）</strong>：確認定案後施放彩帶特效，棋子留在該格並輪替給下一位玩家。</li>
                     </ul>
                 </div>
 
                 <div class="rule-section">
                     <h4>🃏 4. 「機會／命運」事件卡規則（必續選餐廳）</h4>
-                    <p class="rule-note">抽完事件卡<strong>不會直接輪空換人</strong>，系統保證該玩家本回合一定會繼續決定餐廳：</p>
+                    <p class="rule-note">抽完事件卡<strong>不會直接輪空換人</strong>，原玩家保留回合，繼續選餐或取得自由選擇權：</p>
                     <ul>
-                        <li><strong>⚡ 強制位移</strong>：前進 2～3 格或後退 2 格，自動結算新落點餐廳。</li>
+                        <li><strong>⚡ 強制位移</strong>：抽到「餓到狂奔」時，點擊執行後前進 3 格，並依新落點繼續結算。</li>
                         <li><strong>👑 今日晚餐總召權</strong>：可直接從彈窗選擇目前位置「前一格」或「後一格」的店家開吃。</li>
                         <li><strong>🎲 命運重抽通行證</strong>：獲得一次無條件免費重骰機會。</li>
-                        <li><strong>🎯 隨身聚餐任務</strong>：抽到請喝飲料、請小菜、百元預算、加辣試煉或交換試吃時，任務會掛在中央狀態列提醒，<strong>原玩家繼續擲骰選出餐廳</strong>，直到按下定案才解除任務並換下一位。</li>
+                        <li><strong>🎯
+                                隨身聚餐任務</strong>：抽到請喝飲料、請小菜、百元預算、加辣試煉或交換試吃時，任務會掛在中央狀態列提醒，<strong>原玩家繼續擲骰選出餐廳</strong>，若再次接下任務，新任務會取代舊任務；確認定案後解除任務並換下一位。
+                        </li>
                     </ul>
                 </div>
 
                 <div class="rule-section">
                     <h4>✍️ 5. 店家評論與攻略牆（自動跨日存檔）</h4>
                     <ul>
-                        <li>用餐後點擊右側「✍️ 寫評論」可留下 1～5 星評分與必點菜色（系統會自動帶入剛才定案的玩家）。</li>
-                        <li>支援單店篩選、全部瀏覽、按讚（👍）、編輯（✏️）與刪除（🗑️）；所有進度與評論皆自動儲存於本機（localStorage），點擊「↺ 重置棋盤」時歷史評論仍會完整保留。</li>
+                        <li>用餐後點擊右側「✍️ 寫評論」可留下 1～5 星評分與必點菜色（系統預設帶入目前回合的上一位玩家，建議定案後再留言）。</li>
+                        <li>支援單店篩選、全部瀏覽、按讚（👍）、編輯（✏️）與刪除（🗑️）；已儲存的玩家人數、暱稱、棋子位置、輪次與評論保存在本機（localStorage），進行中的事件與任務不會保存，點擊「↺
+                            重置棋盤」時歷史評論仍會完整保留。</li>
                     </ul>
                 </div>
             </div>
