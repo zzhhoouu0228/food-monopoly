@@ -34,8 +34,8 @@ const boardData = [
   { id: 18, name: "英專路夜市", icon: "🏮", type: "special", side: "corner", grid: "1 / 7" },
 
   // 右排（由上往下，共 5 格）
-  { id: 19, name: "黑殿排骨飯", icon: "🍛", type: "restaurant", side: "right", color: "#eab308", grid: "2 / 7" },
-  { id: 20, name: "文化阿給", icon: "🥡", type: "restaurant", side: "right", color: "#eab308", grid: "3 / 7" },
+  { id: 19, name: "文化阿給", icon: "🥡", type: "restaurant", side: "right", color: "#eab308", grid: "3 / 7" },
+  { id: 20, name: "黑殿排骨飯", icon: "🍛", type: "restaurant", side: "right", color: "#eab308", grid: "2 / 7" },
   { id: 21, name: "北新路咖哩", icon: "🍛", type: "restaurant", side: "right", color: "#10b981", grid: "4 / 7" },
   { id: 22, name: "命運", icon: "🔮", type: "fate", side: "right", grid: "5 / 7" },
   { id: 23, name: "源味滷肉飯", icon: "🍚", type: "restaurant", side: "right", color: "#10b981", grid: "6 / 7" }
